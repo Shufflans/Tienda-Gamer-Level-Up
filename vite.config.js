@@ -15,7 +15,7 @@ export default defineConfig({
   base: '/Tienda-Gamer-Level-Up/',
   server: {
     proxy: {
-      "/api": { target: "http://localhost:8080", changeOrigin: true },
+      "/api": { target: "http://localhost:8085", changeOrigin: true },
     },
   },
 })
